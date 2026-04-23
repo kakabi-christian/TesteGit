@@ -25,7 +25,7 @@ nav ul {
 nav ul a {
   text-decoration: none;
   color: white;
-  font-size: 22px;
+  font-size: 20px;
 }
 nav ul a:hover
 {
@@ -44,18 +44,16 @@ nav ul a:hover
   gap: 20px;
 }
 .brn-login-register button {
-  width: 200px;
+  width: 180px;
   height: 45px;
   border-radius: 7px;
   font-weight: bold;
   background-color: orange;
-  opacity:0.9;
-  color: white;
+ color: white;
   cursor: pointer;
   font-size: 18px;
 }
 .brn-login-register button:hover {
-  width: 200px;
   height: 45px;
   border-radius: 7px;
   font-weight: bold;
@@ -68,5 +66,5 @@ nav ul a:hover
 }
 nav
 {
-    margin-left: 10%;
+    margin-left: 18%;
 }
