@@ -95,12 +95,14 @@ body
     font-size: 25px;
     font-weight: bold;
 }
+
 .card:hover
 {
     transform: scale(0.98);
     transition: 0.7s ease-in;
     cursor: pointer;
 }
+
 .btn-order
 {
     width: 320px;
