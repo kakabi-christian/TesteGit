@@ -10,6 +10,8 @@ header {
   align-items: center;
   padding: 10px;
   width: 100%;
+  margin-top: -1%;
+  margin-left: -0.6%;
 }
 .logo-name img {
   width: 50px;
