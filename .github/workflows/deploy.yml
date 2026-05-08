@@ -3,11 +3,13 @@ name: CamerPay - CI/CD Pipeline
 on:
   push:
     branches:
-      - main
+      - master
+        - main
 
   pull_request:
     branches:
       - main
+      - master
 
 jobs:
   validation:
