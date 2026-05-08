@@ -1,0 +1,28 @@
+name: CamerPay - CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validation:
+    name: Validation
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Vérifier l'absence de console.log
+        run: |
+          if grep -r "console.log" .; then
+            echo "Erreur : Des console.log ont été trouvés dans le code."
+            exit 1
+          else
+            echo "Validation réussie : Aucun console.log trouvé."
+          fi
