@@ -1,0 +1,3 @@
+function paiementMtn(montant,telephone)
+{
+}

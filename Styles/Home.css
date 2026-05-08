@@ -1,0 +1,127 @@
+.container .left-side h2 
+{
+    color: orange;
+    font-weight: bold;
+    font-size: 50px;
+    text-transform: capitalize;
+}
+.container .left-side h2 i 
+{
+    color: orange;
+}
+body
+{
+    padding: 0;
+    margin: 0;
+}
+.container
+{
+    padding: 10px;
+    display: flex;
+}
+.container .left-side p 
+{
+    font-size: 22px;
+    justify-content: center;
+    font-weight: bold;
+    opacity: 0.7;
+}
+.left-side .btn-start
+{
+    height: 60px;
+    border-radius: 10px;
+    width: 200px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: green;
+    cursor: pointer;
+    color: white;
+}
+
+.left-side .How-it-work
+{
+    height: 60px;
+    border-radius: 10px;
+    width: 200px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: orange;
+    cursor: pointer;
+}
+.right-side img
+{
+  width: 700px;
+  height: 400px;
+}
+.plate-dessert
+{
+    padding: 10px;
+}
+.card
+{
+    width: 336px;
+    border: 2px black solid;
+    text-align: center;
+    padding: 10px;
+    box-shadow: 0 0 10px black;
+    border-radius: 7px;
+    height: auto;
+}
+.card img
+{
+    width: 200px;
+    height: 150px;
+}
+#name
+{
+    text-align: center;
+    font-weight: bold;
+    
+}
+.stars
+{
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+.Cards
+{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.plate p 
+{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.card:hover
+{
+    transform: scale(0.98);
+    transition: 0.7s ease-in;
+    cursor: pointer;
+}
+
+.btn-order
+{
+    width: 320px;
+    height: 45px;
+    background-color: black;
+    color: white;
+    border-radius: 7px;
+    margin-top: 2%;
+    cursor: pointer;
+    /* display: none; */
+}
+.btn-order:hover
+{
+    width: 320px;
+    height: 45px;
+    background-color: red;
+    color: white;
+    border-radius: 7px;
+    margin-top: 2%;
+    cursor: pointer;
+    transition: 1s ease-in;
+}

@@ -1,0 +1,28 @@
+footer
+{
+    background-color: black;
+    padding: 10px;
+    color: white;
+}
+footer i 
+{
+    color: white;
+    font-size: 25px;
+}
+footer
+{
+    display: flex;
+    align-items: center;
+    gap: 90px;
+
+}
+.access
+{
+    text-align: center;
+    margin-left: 15%;
+}
+.dev
+{
+    text-align: center;
+    margin-left: 15%;
+}
